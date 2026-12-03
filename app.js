@@ -59,7 +59,7 @@ Rabbit:{url:"https://images.pexels.com/photos/35983095/pexels-photo-35983095/fre
 Horse:{url:"https://images.pexels.com/photos/2317182/pexels-photo-2317182.jpeg?cs=srgb&dl=pexels-ebergross-2317182.jpg&fm=jpg",page:"https://www.pexels.com/photo/shallow-focus-photo-of-brown-horse-2317182/",source:"Pixabay"},
 Monkey:{url:"https://images.pexels.com/photos/2499760/pexels-photo-2499760.jpeg?auto=compress&cs=tinysrgb&w=900",page:"https://pixabay.com/photos/monkey-animal-mammal-primate-3703230/",source:"Pixabay"},
 Deer:{url:"https://static.zpe.gov.pl/portal/f/res-minimized/RiNx4Oj3wYr1n/1708521257/VPBx6bl9xuVglba8spMrjMcOw9AFLieP.jpg",page:"https://pixabay.com/photos/animal-deer-mammal-wildlife-6577730/",source:"Pixabay"},
-Squirrel:{url:"https://www.10wallpaper.com/wallpaper/1280x1024/1202/cute_squirrel-wild_animal_desktop_wallpaper_1280x1024.jpg",page:"https://pixabay.com/photos/squirrel-animal-rodent-328077/",source:"Pixabay"},
+Squirrel:{url:"https://cdn.pixabay.com/photo/2024/02/23/19/37/squirrel-8592682_1280.jpg",page:"https://pixabay.com/photos/squirrel-animal-nature-rodent-8592682/",source:"Pixabay"},
 Bear:{url:"https://images.unsplash.com/photo-1729830082669-5ca768b61466?auto=format&fit=crop&fm=jpg&q=80&w=900",page:"https://pixabay.com/photos/brown-bear-animal-wildlife-grizzly-20542/",source:"Pixabay"},
 Parrot:{url:"https://images.pexels.com/photos/18182991/pexels-photo-18182991.jpeg?cs=srgb&dl=pexels-juan-felipe-ramirez-312591454-18182991.jpg&fm=jpg",page:"https://www.pexels.com/photo/close-up-of-green-parrot-sitting-in-nature-18182991/",source:"Pexels"},
 Sparrow:{url:"https://images.pexels.com/photos/2570081/pexels-photo-2570081.jpeg?auto=compress&cs=tinysrgb&w=900",page:"https://pixabay.com/photos/bird-sparrow-nature-outdoor-144303/",source:"Pixabay"},
@@ -70,12 +70,12 @@ Woodpecker:{url:"https://static.myconnect.ae/-/media/yasconnect/project/swad/sto
 Frog:{url:"https://grenouilleanguille-artus.fr/images/article-grenouille.webp",page:"https://pixabay.com/photos/frog-animal-amphibian-green-128540/",source:"Pixabay"},
 Pig:{url:"https://agrobite.pl/files/2023-12/25700_large.jpg",page:"https://pixabay.com/photos/pig-farm-animal-livestock-25605/",source:"Pixabay"},
 Yak:{url:"https://wallpapers.com/images/hd/yak-2000-x-1325-picture-0cvtqi6251vxo6in.jpg",page:"https://pixabay.com/photos/yak-animal-wildlife-himalaya-20834/",source:"Pixabay"},
-Buffalo:{url:"https://www.worldatlas.com/upload/a4/d7/d8/shutterstock-752013505-s3cdn.jpg",page:"https://pixabay.com/photos/buffalo-wildlife-africa-animal-6468/",source:"Pixabay"}
+Buffalo:{url:"https://cdn.pixabay.com/photo/2026/02/14/10/22/10-22-08-939_1280.jpg",page:"https://pixabay.com/photos/buffalo-herd-water-animals-nature-10122495/",source:"Pixabay"}
 };
 for (const animal of animals) {
   const source = photoSources[animal.name];
   animal.photo = source?.url || null;
-  animal.photoCredits = source ? [{title:source.source+' photograph',artist:source.source+' contributor',license:source.source==='Wikimedia Commons'?'See original file licence':'Pixabay Content License',page:source.page}] : [];
+  animal.photoCredits = source ? [{title:source.source+' photograph',artist:source.source+' contributor',license:source.source==='Pexels'?'Pexels License':source.source==='Pixabay'?'Pixabay Content License':'See original file licence',page:source.page}] : [];
 }
 const categoryFor = animal => animal.category || 'Wild Animals';
 const categoryTabs = document.getElementById('category-tabs');
