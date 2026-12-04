@@ -33,8 +33,14 @@ const animals = [
   {name:'Frog', noise:'Ribbit!', emoji:'🐸', color:'#dff1dc', sound:'https://commons.wikimedia.org/wiki/Special:Redirect/file/Frogs_croak_calling_chorus_at_night.ogg', category:'Wild Animals'},
   {name:'Pig', noise:'Oink!', emoji:'🐷', color:'#f8e1e5', sound:'https://commons.wikimedia.org/wiki/Special:Redirect/file/Domestic_pig_grunting.webm', category:'Domestic Animals'},
   {name:'Yak', noise:'Grunt!', emoji:'🐂', color:'#e9e2d9', sound:'assets/clean-audio/cow.ogg', category:'Domestic Animals'},
-  {name:'Buffalo', noise:'Moo!', emoji:'🐃', color:'#e5e8ef', sound:'assets/clean-audio/cow.ogg', category:'Domestic Animals'}
-];
+  {name:'Buffalo', noise:'Moo!', emoji:'🐃', color:'#e5e8ef', sound:'assets/clean-audio/cow.ogg', category:'Domestic Animals'},
+  {name:'Camel', noise:'Grunt!', emoji:'🐪', color:'#f4e6cf', sound:null, category:'Domestic Animals'},
+  {name:'Donkey', noise:'Hee-haw!', emoji:'🫏', color:'#e8e1d8', sound:null, category:'Domestic Animals'},
+  {name:'Hen', noise:'Cluck!', emoji:'🐔', color:'#ffecd4', sound:null, category:'Domestic Animals'},
+  {name:'Guinea Pig', noise:'Squeak!', emoji:'🐹', color:'#f7e5ed', sound:null, category:'Domestic Animals'},
+  {name:'Zebra', noise:'Neigh!', emoji:'🦓', color:'#e8e8e2', sound:null, category:'Wild Animals'},
+  {name:'Giraffe', noise:'Hum!', emoji:'🦒', color:'#fff0cf', sound:null, category:'Wild Animals'},
+  {name:'Fox', noise:'Yip!', emoji:'🦊', color:'#f6e1d1', sound:null, category:'Wild Animals'}];
 
 // Asian-first photo collection: India and South Asia prioritized; wider Asia used where appropriate.
 const photoSources = {
@@ -69,6 +75,13 @@ Woodpecker:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURI
 Frog:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("IndanCommonFrog.jpg")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent("IndanCommonFrog.jpg"),source:"Wikimedia Commons"},
 Pig:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("Piglet_Sasatgre_West_Garo_Oct24_A7CR_03729.jpg")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent("Piglet_Sasatgre_West_Garo_Oct24_A7CR_03729.jpg"),source:"Wikimedia Commons"},
 Yak:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("Yak.jpg")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent("Yak.jpg"),source:"Wikimedia Commons"},
+Camel:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("Dromedary_camel.png")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:Dromedary_camel.png",source:"Wikimedia Commons"},
+Donkey:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("Donkey_India.jpg")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:Donkey_India.jpg",source:"Wikimedia Commons"},
+Hen:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("Domestic_hen.jpg")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:Domestic_hen.jpg",source:"Wikimedia Commons"},
+'Guinea Pig':{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("Guinea_pig.jpg")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:Guinea_pig.jpg",source:"Wikimedia Commons"},
+Zebra:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("Common_Zebra.jpg")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:Common_Zebra.jpg",source:"Wikimedia Commons"},
+Giraffe:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("Giraffe.JPG")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:Giraffe.JPG",source:"Wikimedia Commons"},
+Fox:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("Red_Fox.jpg")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:Red_Fox.jpg",source:"Wikimedia Commons"},
 Buffalo:{url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent("Domestic_Buffalo_Balamuri_Coorg_India_Feb24_D72_25927.jpg")+"?width=900",page:"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent("Domestic_Buffalo_Balamuri_Coorg_India_Feb24_D72_25927.jpg"),source:"Wikimedia Commons"}
 };
 for (const animal of animals) {
