@@ -34,13 +34,13 @@ const animals = [
   {name:'Pig', noise:'Oink!', emoji:'🐷', color:'#f8e1e5', sound:'https://commons.wikimedia.org/wiki/Special:Redirect/file/Domestic_pig_grunting.webm', category:'Domestic Animals'},
   {name:'Yak', noise:'Grunt!', emoji:'🐂', color:'#e9e2d9', sound:'assets/clean-audio/cow.ogg', category:'Domestic Animals'},
   {name:'Buffalo', noise:'Moo!', emoji:'🐃', color:'#e5e8ef', sound:'assets/clean-audio/cow.ogg', category:'Domestic Animals'},
-  {name:'Camel', noise:'Grunt!', emoji:'🐪', color:'#f4e6cf', sound:null, category:'Domestic Animals'},
-  {name:'Donkey', noise:'Hee-haw!', emoji:'🫏', color:'#e8e1d8', sound:null, category:'Domestic Animals'},
-  {name:'Hen', noise:'Cluck!', emoji:'🐔', color:'#ffecd4', sound:null, category:'Domestic Animals'},
-  {name:'Guinea Pig', noise:'Squeak!', emoji:'🐹', color:'#f7e5ed', sound:null, category:'Domestic Animals'},
-  {name:'Zebra', noise:'Neigh!', emoji:'🦓', color:'#e8e8e2', sound:null, category:'Wild Animals'},
-  {name:'Giraffe', noise:'Hum!', emoji:'🦒', color:'#fff0cf', sound:null, category:'Wild Animals'},
-  {name:'Fox', noise:'Yip!', emoji:'🦊', color:'#f6e1d1', sound:null, category:'Wild Animals'}];
+  {name:'Camel', noise:'Grunt!', emoji:'🐪', color:'#f4e6cf', sound:'https://commons.wikimedia.org/wiki/Special:Redirect/file/Cri%20du%20chameau.ogg', category:'Domestic Animals'},
+  {name:'Donkey', noise:'Hee-haw!', emoji:'🫏', color:'#e8e1d8', sound:'https://commons.wikimedia.org/wiki/Special:Redirect/file/157763%20felix-blume%20a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav', category:'Domestic Animals'},
+  {name:'Hen', noise:'Cluck!', emoji:'🐔', color:'#ffecd4', sound:'https://commons.wikimedia.org/wiki/Special:Redirect/file/Hen%20announcing%20shes%20lain%20an%20egg.ogg', category:'Domestic Animals'},
+  {name:'Guinea Pig', noise:'Squeak!', emoji:'🐹', color:'#f7e5ed', sound:'https://commons.wikimedia.org/wiki/Special:Redirect/file/Guinea%20Pig%20Chirping.ogg', category:'Domestic Animals'},
+  {name:'Zebra', noise:'Bray!', emoji:'🦓', color:'#e8e8e2', sound:null, category:'Wild Animals'},
+  {name:'Giraffe', noise:'Hum!', emoji:'🦒', color:'#fff0cf', sound:'https://commons.wikimedia.org/wiki/Special:Redirect/file/Giraffe%20Hum.oga', category:'Wild Animals'},
+  {name:'Fox', noise:'Yip!', emoji:'🦊', color:'#f6e1d1', sound:'https://commons.wikimedia.org/wiki/Special:Redirect/file/Red%20Fox%20(Vulpes%20vulpes)%20(W1CDR0001529%20BD12).ogg', category:'Wild Animals'}];
 
 // Asian-first photo collection: India and South Asia prioritized; wider Asia used where appropriate.
 const photoSources = {
